@@ -54,7 +54,7 @@ The use of “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT
   * [Commit Authorship](#commit-authorship)
   * [Copyrights](#copyrights)
   * [Workflow](#workflow)
-  * [GitLab Issues](#gitlab-issues)
+  * [GitHub Issues](#github-issues)
   * [Licensing](#licensing)
   * [Wiki](#wiki)
   * [Stability](#stability)
@@ -347,11 +347,11 @@ __Software deviations are defined as exemptions granted for software requirement
 * Force pushing branches SHOULD be avoided.
 * In the event of a force pushed branch, backup branches of the pre-forced HEAD MUST be made.
 
-## GitLab Issues
+## GitHub Issues
 
-* Device maintainer(s) MUST have a GitLab account for bug tracking and cross-team collaboration.
+* Device maintainer(s) MUST have a GitHub account for bug tracking and cross-team collaboration.
 * Device maintainer(s) MUST routinely triage, answer and close bug reports.
-* Device maintainer(s) SHOULD make their GitLab name match their maintainer name as displayed on the Wiki.
+* Device maintainer(s) SHOULD make their GitHub name match their maintainer name as displayed on the Wiki.
 
 ## Licensing
 
