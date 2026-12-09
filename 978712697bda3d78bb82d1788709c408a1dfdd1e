@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51d50552_6b563910",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-09T23:13:07Z",
+      "side": 1,
+      "message": "we don\u0027t allow prebuilt vendor on A/B period - go build your vendor image.",
+      "revId": "978712697bda3d78bb82d1788709c408a1dfdd1e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
