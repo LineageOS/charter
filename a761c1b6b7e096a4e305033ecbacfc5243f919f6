@@ -34,6 +34,24 @@
       "parentUuid": "5f221b02_1c96823d",
       "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e982c1d0_5b6757d1",
+        "filename": "device-support-requirements.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 11883
+      },
+      "writtenOn": "2026-12-14T21:52:35Z",
+      "side": 1,
+      "message": "ah my bad, didn\u0027t read the file name",
+      "parentUuid": "a8d27feb_4d2bc8b4",
+      "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
