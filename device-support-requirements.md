@@ -338,9 +338,30 @@ __Software deviations are defined as exemptions granted for software requirement
 
 ## Copyrights
 
-* All original contributions MUST be copyrighted as “(C) [YEAR] The LineageOS Project”.
-* All LineageOS copyrights MUST only be additive to the copyright header.
-* Do not remove copyrights from CyanogenMod, Cyanogen Inc or any other upstream.
+* All original contributions MUST be copyrighted to The LineageOS Project using an [SPDX](https://spdx.dev/learn/handling-license-info/) header, with no year.
+  * The header MUST also credit any other relevant copyright holders (e.g. The Android Open Source Project, the OEM).
+  * The header MUST include an `SPDX-License-Identifier` matching the license of the file (see [Licensing](#licensing)).
+  * Existing year-based headers MAY be left as-is, but new files MUST use the SPDX form.
+
+* Example (makefile, Apache 2.0):
+
+  ```makefile
+  #
+  # SPDX-FileCopyrightText: 2014 The Android Open Source Project
+  # SPDX-FileCopyrightText: The LineageOS Project
+  # SPDX-License-Identifier: Apache-2.0
+  #
+  ```
+
+* Example (kernel source, GPLv2):
+
+  ```c
+  /*
+   * SPDX-License-Identifier: GPL-2.0-only
+   * SPDX-FileCopyrightText: The LineageOS Project
+   */
+  ```
+
 
 ## Workflow
 
