@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ced0a55_0d345129",
+        "filename": "device-support-requirements.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-14T17:40:52Z",
+      "side": 1,
+      "message": "Isn\u0027t this kinda duplicating lines 364/365?",
+      "revId": "267aeab549d533773b366f1c9a99fc246d798340",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
