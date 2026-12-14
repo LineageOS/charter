@@ -16,6 +16,24 @@
       "message": "Maybe add a PS to follow existing conventions in the file",
       "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8d27feb_4d2bc8b4",
+        "filename": "device-support-requirements.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-14T21:34:35Z",
+      "side": 1,
+      "message": "No? - the point of this is, if you\u0027re adding a new new file it should be SPDX? Am I misunderstanding your comment?",
+      "parentUuid": "5f221b02_1c96823d",
+      "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
