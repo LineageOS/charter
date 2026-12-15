@@ -52,6 +52,23 @@
       "parentUuid": "a8d27feb_4d2bc8b4",
       "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5b29790_259deee9",
+        "filename": "device-support-requirements.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 2195
+      },
+      "writtenOn": "2026-12-15T06:50:43Z",
+      "side": 1,
+      "message": "```suggestion\n  * Existing year-based headers MUST be left as-is, but new files MUST use the SPDX form.\n```\n\nShould this be a MUST too to avoid unnecessary changes to existing of more importantly upstream files?",
+      "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

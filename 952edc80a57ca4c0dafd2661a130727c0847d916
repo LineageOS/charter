@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "570a1787_e96e65c3",
+        "filename": "device-support-requirements.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 2195
+      },
+      "writtenOn": "2026-12-15T06:50:43Z",
+      "side": 0,
+      "message": "Should we keep a generic version of Do not remove copyrights?",
+      "revId": "952edc80a57ca4c0dafd2661a130727c0847d916",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
