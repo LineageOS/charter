@@ -16,6 +16,24 @@
       "message": "Should we keep a generic version of Do not remove copyrights?",
       "revId": "952edc80a57ca4c0dafd2661a130727c0847d916",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20fecfcd_941e8a50",
+        "filename": "device-support-requirements.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:41:05Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "570a1787_e96e65c3",
+      "revId": "952edc80a57ca4c0dafd2661a130727c0847d916",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

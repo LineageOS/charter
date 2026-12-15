@@ -87,6 +87,24 @@
       "parentUuid": "f5b29790_259deee9",
       "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25d1f43d_ac9c2187",
+        "filename": "device-support-requirements.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:41:05Z",
+      "side": 1,
+      "message": "some people already SPDX\u0027d all the things. So I made it should, but addressed.",
+      "parentUuid": "d1e85cfc_460f06c8",
+      "revId": "a761c1b6b7e096a4e305033ecbacfc5243f919f6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
